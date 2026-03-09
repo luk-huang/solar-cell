@@ -1,0 +1,93 @@
+{
+  "root": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation",
+  "batch_summary": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/batch_output_summary.json",
+  "outdir": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/aggregate_output",
+  "days": [
+    "Fri2",
+    "Fri9am",
+    "Thu2",
+    "Thu9",
+    "Tue2",
+    "Wed9"
+  ],
+  "record_count": 90,
+  "metric_count": 19,
+  "plots_written": [
+    {
+      "metric": "dark.I_s_A",
+      "plot": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/aggregate_output/dark.I_s_A.png"
+    },
+    {
+      "metric": "dark.R_series_ohm",
+      "plot": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/aggregate_output/dark.R_series_ohm.png"
+    },
+    {
+      "metric": "dark.R_shunt_ohm",
+      "plot": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/aggregate_output/dark.R_shunt_ohm.png"
+    },
+    {
+      "metric": "dark.n_ideality",
+      "plot": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/aggregate_output/dark.n_ideality.png"
+    },
+    {
+      "metric": "dark.saturation_intercept_lnA",
+      "plot": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/aggregate_output/dark.saturation_intercept_lnA.png"
+    },
+    {
+      "metric": "dark.saturation_points_used",
+      "plot": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/aggregate_output/dark.saturation_points_used.png"
+    },
+    {
+      "metric": "dark.saturation_slope_V",
+      "plot": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/aggregate_output/dark.saturation_slope_V.png"
+    },
+    {
+      "metric": "dark.saturation_slope_over_VT",
+      "plot": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/aggregate_output/dark.saturation_slope_over_VT.png"
+    },
+    {
+      "metric": "dark.series_intercept_v",
+      "plot": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/aggregate_output/dark.series_intercept_v.png"
+    },
+    {
+      "metric": "dark.series_points_used",
+      "plot": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/aggregate_output/dark.series_points_used.png"
+    },
+    {
+      "metric": "dark.shunt_intercept_v",
+      "plot": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/aggregate_output/dark.shunt_intercept_v.png"
+    },
+    {
+      "metric": "dark.shunt_points_used",
+      "plot": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/aggregate_output/dark.shunt_points_used.png"
+    },
+    {
+      "metric": "light.FF",
+      "plot": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/aggregate_output/light.FF.png"
+    },
+    {
+      "metric": "light.I_max_A",
+      "plot": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/aggregate_output/light.I_max_A.png"
+    },
+    {
+      "metric": "light.I_sc_A",
+      "plot": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/aggregate_output/light.I_sc_A.png"
+    },
+    {
+      "metric": "light.P_max_W",
+      "plot": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/aggregate_output/light.P_max_W.png"
+    },
+    {
+      "metric": "light.V_max_V",
+      "plot": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/aggregate_output/light.V_max_V.png"
+    },
+    {
+      "metric": "light.V_oc_V",
+      "plot": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/aggregate_output/light.V_oc_V.png"
+    },
+    {
+      "metric": "light.efficiency",
+      "plot": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/aggregate_output/light.efficiency.png"
+    }
+  ]
+}

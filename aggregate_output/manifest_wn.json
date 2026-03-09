@@ -1,0 +1,87 @@
+{
+  "root": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation",
+  "batch_summary": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/batch_output_summary.json",
+  "device_info": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/DEVICE_INFO.md",
+  "outdir": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/aggregate_output",
+  "days": [
+    "Fri2",
+    "Fri9am",
+    "Thu2",
+    "Thu9",
+    "Tue2",
+    "Wed9"
+  ],
+  "record_count": 88,
+  "plots_written": [
+    {
+      "metric_key": "dark.R_shunt_ohm",
+      "metric_label": "Shunt resistance (ohm)",
+      "plot": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/aggregate_output/dark.R_shunt_ohm_vs_WN.png"
+    },
+    {
+      "metric_key": "dark.R_series_ohm",
+      "metric_label": "Series resistance (ohm, corrected)",
+      "plot": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/aggregate_output/dark.R_series_ohm_vs_WN.png"
+    },
+    {
+      "metric_key": "dark.I_s_A",
+      "metric_label": "Saturation current I_s (A)",
+      "plot": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/aggregate_output/dark.I_s_A_vs_WN.png"
+    },
+    {
+      "metric_key": "dark.n_ideality",
+      "metric_label": "n_ideality",
+      "plot": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/aggregate_output/dark.n_ideality_vs_WN.png"
+    },
+    {
+      "metric_key": "light.P_max_W",
+      "metric_label": "P_max (W)",
+      "plot": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/aggregate_output/light.P_max_W_vs_WN.png"
+    },
+    {
+      "metric_key": "light.efficiency",
+      "metric_label": "Efficiency",
+      "plot": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/aggregate_output/light.efficiency_vs_WN.png"
+    },
+    {
+      "metric_key": "light.FF",
+      "metric_label": "Fill factor (FF)",
+      "plot": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/aggregate_output/light.FF_vs_WN.png"
+    },
+    {
+      "metric_key": "light.I_sc_A",
+      "metric_label": "I_sc (A)",
+      "plot": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/aggregate_output/light.I_sc_A_vs_WN.png"
+    },
+    {
+      "metric_key": "dark.R_series_ohm_log_vs_log_NW",
+      "metric_label": "log10(R_series) vs log10(N*W)",
+      "plot": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/aggregate_output/dark.R_series_ohm_log_vs_log_NW.png"
+    },
+    {
+      "metric_key": "dark.R_shunt_ohm_log_vs_log_NW",
+      "metric_label": "log10(R_shunt) vs log10(N*W)",
+      "plot": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/aggregate_output/dark.R_shunt_ohm_log_vs_log_NW.png"
+    },
+    {
+      "metric_key": "light.efficiency_vs_dark.n_ideality",
+      "metric_label": "Efficiency vs n_ideality",
+      "plot": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/aggregate_output/efficiency_vs_n_ideality.png"
+    },
+    {
+      "metric_key": "light.efficiency_vs_dark.R_series_ohm",
+      "metric_label": "Efficiency vs R_series",
+      "plot": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/aggregate_output/efficiency_vs_R_series.png"
+    },
+    {
+      "metric_key": "light.efficiency_vs_dark.R_shunt_ohm",
+      "metric_label": "Efficiency vs R_shunt",
+      "plot": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/aggregate_output/efficiency_vs_R_shunt.png"
+    },
+    {
+      "metric_key": "dark.saturation_slope_over_VT",
+      "metric_label": "$n_{ideality}$",
+      "plot": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/aggregate_output/dark.saturation_slope_over_VT.png"
+    }
+  ]
+}

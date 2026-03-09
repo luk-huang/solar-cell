@@ -1,0 +1,36 @@
+{
+  "device": "T2-D10",
+  "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Tue2/T2-D10-Dark_JV.csv",
+  "light_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Tue2/T2-D10-Light_JV.csv",
+  "status": "ok",
+  "plots": {
+    "dark_fit": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Tue2/output/T2-D10_dark_fit.png",
+    "light_power": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Tue2/output/T2-D10_light_power.png"
+  },
+  "n_ideality_seed": 1.85,
+  "n_ideality_source": "saturation_slope_over_VT",
+  "n_ideality": 1.9082199303375666,
+  "dark_metrics": {
+    "n_ideality": 1.9082199303375666,
+    "R_series_ohm": 2.1718107861830283,
+    "R_shunt_ohm": 127592.40309441635,
+    "I_s_A": 1.4619495919192258e-07,
+    "saturation_slope_V": 0.0493274851992261,
+    "saturation_slope_over_VT": 1.9082199303375666,
+    "series_points_used": 8,
+    "shunt_points_used": 31,
+    "saturation_points_used": 18,
+    "series_intercept_v": 0.5465712784248428,
+    "shunt_intercept_v": 0.05270332782060528,
+    "saturation_intercept_lnA": -15.738324769076561
+  },
+  "light_metrics": {
+    "V_oc_V": 0.5803805593744927,
+    "I_sc_A": -0.088932685554,
+    "V_max_V": 0.3639999999999999,
+    "I_max_A": -0.069953046739,
+    "P_max_W": 0.025462909012995992,
+    "FF": 0.4933257153118834,
+    "efficiency": 0.09946448833201559
+  }
+}

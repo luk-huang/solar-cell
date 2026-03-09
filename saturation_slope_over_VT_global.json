@@ -1,0 +1,637 @@
+{
+  "root": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation",
+  "generated_at_utc": "2026-03-05T02:12:51.153460+00:00",
+  "count": 90,
+  "devices": [
+    {
+      "folder": "Fri2",
+      "device": "Fri2pm-0",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Fri2/Fri2pm-0 Dark_JV.csv",
+      "n_ideality": 2.6654920243631635,
+      "saturation_slope_over_VT": 2.681043002967923
+    },
+    {
+      "folder": "Fri2",
+      "device": "Fri2pm-1",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Fri2/Fri2pm-1 Dark_JV.csv",
+      "n_ideality": 2.553071961762575,
+      "saturation_slope_over_VT": 2.553071961762575
+    },
+    {
+      "folder": "Fri2",
+      "device": "Fri2pm-10",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Fri2/Fri2pm-10 Dark_JV.csv",
+      "n_ideality": 2.9333120196155953,
+      "saturation_slope_over_VT": 2.9744474901758484
+    },
+    {
+      "folder": "Fri2",
+      "device": "Fri2pm-11",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Fri2/Fri2pm-11 Dark_JV.csv",
+      "n_ideality": 2.361878584190553,
+      "saturation_slope_over_VT": 2.4114241173418627
+    },
+    {
+      "folder": "Fri2",
+      "device": "Fri2pm-12",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Fri2/Fri2pm-12 Dark_JV.csv",
+      "n_ideality": 2.6718912697770048,
+      "saturation_slope_over_VT": 2.6846024830814206
+    },
+    {
+      "folder": "Fri2",
+      "device": "Fri2pm-13",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Fri2/Fri2pm-13 Dark_JV.csv",
+      "n_ideality": 2.9045123297799953,
+      "saturation_slope_over_VT": 2.9045123297799953
+    },
+    {
+      "folder": "Fri2",
+      "device": "Fri2pm-14",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Fri2/Fri2pm-14 Dark_JV.csv",
+      "n_ideality": 3.3852644846283297,
+      "saturation_slope_over_VT": 3.3852644846283297
+    },
+    {
+      "folder": "Fri2",
+      "device": "Fri2pm-2",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Fri2/Fri2pm-2 Dark_JV.csv",
+      "n_ideality": 2.7567848099786505,
+      "saturation_slope_over_VT": 2.8099816860636007
+    },
+    {
+      "folder": "Fri2",
+      "device": "Fri2pm-5",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Fri2/Fri2pm-5 Dark_JV.csv",
+      "n_ideality": 2.6290561109936226,
+      "saturation_slope_over_VT": 2.6290561109936226
+    },
+    {
+      "folder": "Fri2",
+      "device": "Fri2pm-6",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Fri2/Fri2pm-6 Dark_JV.csv",
+      "n_ideality": 2.766238192639964,
+      "saturation_slope_over_VT": 2.766238192639964
+    },
+    {
+      "folder": "Fri2",
+      "device": "Fri2pm-7",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Fri2/Fri2pm-7 Dark_JV.csv",
+      "n_ideality": 2.2872755861216407,
+      "saturation_slope_over_VT": 2.2872755861216407
+    },
+    {
+      "folder": "Fri9am",
+      "device": "F9-D0",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Fri9am/F9-D0-Dark_JV.csv",
+      "n_ideality": 1.1472464863297558,
+      "saturation_slope_over_VT": 1.1472464863297558
+    },
+    {
+      "folder": "Fri9am",
+      "device": "F9-D1",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Fri9am/F9-D1-Dark_JV.csv",
+      "n_ideality": 1.1367668307479384,
+      "saturation_slope_over_VT": 1.1367668307479384
+    },
+    {
+      "folder": "Fri9am",
+      "device": "F9-D10",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Fri9am/F9-D10-Dark_JV.csv",
+      "n_ideality": 1.6259673158648753,
+      "saturation_slope_over_VT": 1.6259673158648753
+    },
+    {
+      "folder": "Fri9am",
+      "device": "F9-D11",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Fri9am/F9-D11-Dark_JV.csv",
+      "n_ideality": 0.3310844243003554,
+      "saturation_slope_over_VT": 0.3310844243003554
+    },
+    {
+      "folder": "Fri9am",
+      "device": "F9-D12",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Fri9am/F9-D12-Dark_JV.csv",
+      "n_ideality": 0.8285810512715758,
+      "saturation_slope_over_VT": 0.8285810512715758
+    },
+    {
+      "folder": "Fri9am",
+      "device": "F9-D13",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Fri9am/F9-D13-Dark_JV.csv",
+      "n_ideality": 2.518193676788222,
+      "saturation_slope_over_VT": 2.518193676788222
+    },
+    {
+      "folder": "Fri9am",
+      "device": "F9-D14",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Fri9am/F9-D14-Dark_JV.csv",
+      "n_ideality": 3.114304823907205,
+      "saturation_slope_over_VT": 3.114304823907205
+    },
+    {
+      "folder": "Fri9am",
+      "device": "F9-D2",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Fri9am/F9-D2-Dark_JV.csv",
+      "n_ideality": 1.350564264057807,
+      "saturation_slope_over_VT": 1.350564264057807
+    },
+    {
+      "folder": "Fri9am",
+      "device": "F9-D3",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Fri9am/F9-D3-Dark_JV.csv",
+      "n_ideality": 2.931142005595379,
+      "saturation_slope_over_VT": 2.931142005595379
+    },
+    {
+      "folder": "Fri9am",
+      "device": "F9-D4",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Fri9am/F9-D4-Dark_JV.csv",
+      "n_ideality": 1.1350199945140766,
+      "saturation_slope_over_VT": 1.1350199945140766
+    },
+    {
+      "folder": "Fri9am",
+      "device": "F9-D5",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Fri9am/F9-D5-Dark_JV.csv",
+      "n_ideality": 0.7265579591394434,
+      "saturation_slope_over_VT": 0.7265579591394434
+    },
+    {
+      "folder": "Fri9am",
+      "device": "F9-D6",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Fri9am/F9-D6-Dark_JV.csv",
+      "n_ideality": 0.977478514079416,
+      "saturation_slope_over_VT": 0.977478514079416
+    },
+    {
+      "folder": "Fri9am",
+      "device": "F9-D7",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Fri9am/F9-D7-Dark_JV.csv",
+      "n_ideality": 1.1506035299366568,
+      "saturation_slope_over_VT": 1.1506035299366568
+    },
+    {
+      "folder": "Fri9am",
+      "device": "F9-D8",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Fri9am/F9-D8-Dark_JV.csv",
+      "n_ideality": 0.9720820172962953,
+      "saturation_slope_over_VT": 0.9720820172962953
+    },
+    {
+      "folder": "Fri9am",
+      "device": "F9-D9",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Fri9am/F9-D9-Dark_JV.csv",
+      "n_ideality": 1.157152234872954,
+      "saturation_slope_over_VT": 1.157152234872954
+    },
+    {
+      "folder": "Fri9am",
+      "device": "T2-D0",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Fri9am/T2-D0-Dark_JV.csv",
+      "n_ideality": 1.9009118949537895,
+      "saturation_slope_over_VT": 1.9009118949537895
+    },
+    {
+      "folder": "Fri9am",
+      "device": "T2-D8",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Fri9am/T2-D8-Dark_JV.csv",
+      "n_ideality": 2.284707487798558,
+      "saturation_slope_over_VT": 2.701399487501093
+    },
+    {
+      "folder": "Thu2",
+      "device": "R2_D0",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Thu2/R2_D0_dark_JV.csv",
+      "n_ideality": 2.450092049346816,
+      "saturation_slope_over_VT": 2.6541635057159323
+    },
+    {
+      "folder": "Thu2",
+      "device": "R2_D1",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Thu2/R2_D1_dark_JV.csv",
+      "n_ideality": 2.6235629128783593,
+      "saturation_slope_over_VT": 2.6235629128783593
+    },
+    {
+      "folder": "Thu2",
+      "device": "R2_D10",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Thu2/R2_D10_dark_JV.csv",
+      "n_ideality": 2.2809063412909154,
+      "saturation_slope_over_VT": 2.2809063412909154
+    },
+    {
+      "folder": "Thu2",
+      "device": "R2_D11",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Thu2/R2_D11_dark_JV.csv",
+      "n_ideality": 1.8392811772611983,
+      "saturation_slope_over_VT": 1.8392811772611983
+    },
+    {
+      "folder": "Thu2",
+      "device": "R2_D12",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Thu2/R2_D12_dark_JV.csv",
+      "n_ideality": 2.4583873859624736,
+      "saturation_slope_over_VT": 2.773362261207013
+    },
+    {
+      "folder": "Thu2",
+      "device": "R2_D13",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Thu2/R2_D13_dark_JV.csv",
+      "n_ideality": 2.2819534493776623,
+      "saturation_slope_over_VT": 2.2819534493776623
+    },
+    {
+      "folder": "Thu2",
+      "device": "R2_D14",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Thu2/R2_D14_dark_JV.csv",
+      "n_ideality": 1.8863235290945313,
+      "saturation_slope_over_VT": 1.8863235290945313
+    },
+    {
+      "folder": "Thu2",
+      "device": "R2_D2",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Thu2/R2_D2_dark_JV.csv",
+      "n_ideality": 2.4609174642863736,
+      "saturation_slope_over_VT": 2.4863102814752884
+    },
+    {
+      "folder": "Thu2",
+      "device": "R2_D3",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Thu2/R2_D3_dark_JV.csv",
+      "n_ideality": 2.4589943804784533,
+      "saturation_slope_over_VT": 2.4589943804784533
+    },
+    {
+      "folder": "Thu2",
+      "device": "R2_D4",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Thu2/R2_D4_dark_JV.csv",
+      "n_ideality": 2.6137076080519566,
+      "saturation_slope_over_VT": 3.2139631014089414
+    },
+    {
+      "folder": "Thu2",
+      "device": "R2_D5",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Thu2/R2_D5_dark_JV.csv",
+      "n_ideality": 1.892429536884113,
+      "saturation_slope_over_VT": 1.892429536884113
+    },
+    {
+      "folder": "Thu2",
+      "device": "R2_D6",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Thu2/R2_D6_dark_JV.csv",
+      "n_ideality": 2.1474220937514037,
+      "saturation_slope_over_VT": 2.1474220937514037
+    },
+    {
+      "folder": "Thu2",
+      "device": "R2_D7",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Thu2/R2_D7_dark_JV.csv",
+      "n_ideality": 2.2572682914496816,
+      "saturation_slope_over_VT": 2.292368571045776
+    },
+    {
+      "folder": "Thu2",
+      "device": "R2_D8",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Thu2/R2_D8_dark_JV.csv",
+      "n_ideality": 2.136753106100948,
+      "saturation_slope_over_VT": 2.172379439403579
+    },
+    {
+      "folder": "Thu2",
+      "device": "R2_D9",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Thu2/R2_D9_dark_JV.csv",
+      "n_ideality": 2.5807556384397037,
+      "saturation_slope_over_VT": 2.5807556384397037
+    },
+    {
+      "folder": "Thu9",
+      "device": "R9-0",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Thu9/R9-0-Dark_JV.csv",
+      "n_ideality": 1.8181829190683294,
+      "saturation_slope_over_VT": 1.8181829190683294
+    },
+    {
+      "folder": "Thu9",
+      "device": "R9-1",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Thu9/R9-1-Dark_JV.csv",
+      "n_ideality": 2.1002727035149236,
+      "saturation_slope_over_VT": 2.1002727035149236
+    },
+    {
+      "folder": "Thu9",
+      "device": "R9-10",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Thu9/R9-10-Dark_JV.csv",
+      "n_ideality": 1.9245056408046324,
+      "saturation_slope_over_VT": 1.9546739933715007
+    },
+    {
+      "folder": "Thu9",
+      "device": "R9-11",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Thu9/R9-11-Dark_JV.csv",
+      "n_ideality": 1.7985664853615715,
+      "saturation_slope_over_VT": 1.7985664853615715
+    },
+    {
+      "folder": "Thu9",
+      "device": "R9-12",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Thu9/R9-12-Dark_JV.csv",
+      "n_ideality": 2.0420868739325098,
+      "saturation_slope_over_VT": 2.0772205412928044
+    },
+    {
+      "folder": "Thu9",
+      "device": "R9-13",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Thu9/R9-13-Dark_JV.csv",
+      "n_ideality": 2.3264974851608216,
+      "saturation_slope_over_VT": 2.376551959557541
+    },
+    {
+      "folder": "Thu9",
+      "device": "R9-14",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Thu9/R9-14-Dark_JV.csv",
+      "n_ideality": 1.870564083065203,
+      "saturation_slope_over_VT": 1.870564083065203
+    },
+    {
+      "folder": "Thu9",
+      "device": "R9-2",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Thu9/R9-2-Dark_JV.csv",
+      "n_ideality": 2.244991850884422,
+      "saturation_slope_over_VT": 2.407942981815995
+    },
+    {
+      "folder": "Thu9",
+      "device": "R9-3",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Thu9/R9-3-Dark_JV.csv",
+      "n_ideality": 2.187789274267012,
+      "saturation_slope_over_VT": 2.312837959005411
+    },
+    {
+      "folder": "Thu9",
+      "device": "R9-4",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Thu9/R9-4-Dark_JV.csv",
+      "n_ideality": 2.0550815384463887,
+      "saturation_slope_over_VT": 2.0550815384463887
+    },
+    {
+      "folder": "Thu9",
+      "device": "R9-5",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Thu9/R9-5-Dark_JV.csv",
+      "n_ideality": 1.8955844489670353,
+      "saturation_slope_over_VT": 1.8955844489670353
+    },
+    {
+      "folder": "Thu9",
+      "device": "R9-6",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Thu9/R9-6-Dark_JV.csv",
+      "n_ideality": 2.0332913293992205,
+      "saturation_slope_over_VT": 2.0652699211814713
+    },
+    {
+      "folder": "Thu9",
+      "device": "R9-7",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Thu9/R9-7-Dark_JV.csv",
+      "n_ideality": 2.069981717297439,
+      "saturation_slope_over_VT": 2.069981717297439
+    },
+    {
+      "folder": "Thu9",
+      "device": "R9-8",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Thu9/R9-8-Dark_JV.csv",
+      "n_ideality": 2.448101008268072,
+      "saturation_slope_over_VT": 2.4693192413173284
+    },
+    {
+      "folder": "Thu9",
+      "device": "R9-9",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Thu9/R9-9-Dark_JV.csv",
+      "n_ideality": 2.3609265959153887,
+      "saturation_slope_over_VT": 2.401314871175824
+    },
+    {
+      "folder": "Tue2",
+      "device": "T2-D0",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Tue2/T2-D0-Dark_JV.csv",
+      "n_ideality": 1.8629359309774747,
+      "saturation_slope_over_VT": 1.8629359309774747
+    },
+    {
+      "folder": "Tue2",
+      "device": "T2-D1",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Tue2/T2-D1-Dark_JV.csv",
+      "n_ideality": 1.7534757765612043,
+      "saturation_slope_over_VT": 1.7317598214839243
+    },
+    {
+      "folder": "Tue2",
+      "device": "T2-D10",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Tue2/T2-D10-Dark_JV.csv",
+      "n_ideality": 1.9082199303375666,
+      "saturation_slope_over_VT": 1.9082199303375666
+    },
+    {
+      "folder": "Tue2",
+      "device": "T2-D11",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Tue2/T2-D11-Dark_JV.csv",
+      "n_ideality": 2.052892814979529,
+      "saturation_slope_over_VT": 2.052892814979529
+    },
+    {
+      "folder": "Tue2",
+      "device": "T2-D12",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Tue2/T2-D12-Dark_JV.csv",
+      "n_ideality": 1.9053287150155547,
+      "saturation_slope_over_VT": 1.9053287150155547
+    },
+    {
+      "folder": "Tue2",
+      "device": "T2-D13",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Tue2/T2-D13-Dark_JV.csv",
+      "n_ideality": 2.301748145042888,
+      "saturation_slope_over_VT": 2.301748145042888
+    },
+    {
+      "folder": "Tue2",
+      "device": "T2-D14",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Tue2/T2-D14-Dark_JV.csv",
+      "n_ideality": 1.8708269650383682,
+      "saturation_slope_over_VT": 1.8708269650383682
+    },
+    {
+      "folder": "Tue2",
+      "device": "T2-D2",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Tue2/T2-D2-Dark_JV.csv",
+      "n_ideality": 2.1517448655999454,
+      "saturation_slope_over_VT": 2.185730931242702
+    },
+    {
+      "folder": "Tue2",
+      "device": "T2-D3",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Tue2/T2-D3-Dark_JV.csv",
+      "n_ideality": 2.0522541030270594,
+      "saturation_slope_over_VT": 2.09289742183657
+    },
+    {
+      "folder": "Tue2",
+      "device": "T2-D4",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Tue2/T2-D4-Dark_JV.csv",
+      "n_ideality": 1.8646701389581288,
+      "saturation_slope_over_VT": 1.7900635854515161
+    },
+    {
+      "folder": "Tue2",
+      "device": "T2-D5",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Tue2/T2-D5-Dark_JV.csv",
+      "n_ideality": 2.378331489424356,
+      "saturation_slope_over_VT": 2.444279796280907
+    },
+    {
+      "folder": "Tue2",
+      "device": "T2-D6",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Tue2/T2-D6-Dark_JV.csv",
+      "n_ideality": 1.8451421603851799,
+      "saturation_slope_over_VT": 1.8451421603851799
+    },
+    {
+      "folder": "Tue2",
+      "device": "T2-D7",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Tue2/T2-D7-Dark_JV.csv",
+      "n_ideality": 2.36748657627529,
+      "saturation_slope_over_VT": 2.411213046180515
+    },
+    {
+      "folder": "Tue2",
+      "device": "T2-D8",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Tue2/T2-D8-Dark_JV.csv",
+      "n_ideality": 2.4398662129989144,
+      "saturation_slope_over_VT": 2.5137909704787216
+    },
+    {
+      "folder": "Tue2",
+      "device": "T2-D9",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Tue2/T2-D9-Dark_JV.csv",
+      "n_ideality": 2.060067990224039,
+      "saturation_slope_over_VT": 2.060067990224039
+    },
+    {
+      "folder": "Tue2",
+      "device": "T2_D0",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Tue2/T2_D0_dark_JV.csv",
+      "n_ideality": 1.943349623171509,
+      "saturation_slope_over_VT": 1.943349623171509
+    },
+    {
+      "folder": "Tue2",
+      "device": "T2_D8",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Tue2/T2_D8_dark_JV.csv",
+      "n_ideality": 2.2337870360264143,
+      "saturation_slope_over_VT": 2.925120327372514
+    },
+    {
+      "folder": "Wed9",
+      "device": "W9-10",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Wed9/W9-10-Dark_JV.csv",
+      "n_ideality": 2.1934003881707356,
+      "saturation_slope_over_VT": 2.1934003881707356
+    },
+    {
+      "folder": "Wed9",
+      "device": "W9-11",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Wed9/W9-11-Dark_JV.csv",
+      "n_ideality": 2.2586252648964638,
+      "saturation_slope_over_VT": 2.2586252648964638
+    },
+    {
+      "folder": "Wed9",
+      "device": "W9-12",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Wed9/W9-12-Dark_JV.csv",
+      "n_ideality": 2.3760164762619413,
+      "saturation_slope_over_VT": 2.4229898567096537
+    },
+    {
+      "folder": "Wed9",
+      "device": "W9-13",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Wed9/W9-13-Dark_JV.csv",
+      "n_ideality": 1.776993621302003,
+      "saturation_slope_over_VT": 1.776993621302003
+    },
+    {
+      "folder": "Wed9",
+      "device": "W9-14",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Wed9/W9-14-Dark_JV.csv",
+      "n_ideality": 2.576077680867254,
+      "saturation_slope_over_VT": 2.576077680867254
+    },
+    {
+      "folder": "Wed9",
+      "device": "W9-D0",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Wed9/W9-D0-Dark_JV.csv",
+      "n_ideality": 2.2503261183308716,
+      "saturation_slope_over_VT": 2.3953604434832143
+    },
+    {
+      "folder": "Wed9",
+      "device": "W9-D1",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Wed9/W9-D1-Dark_JV.csv",
+      "n_ideality": 2.224446108264219,
+      "saturation_slope_over_VT": 2.224446108264219
+    },
+    {
+      "folder": "Wed9",
+      "device": "W9-D2",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Wed9/W9-D2-Dark_JV.csv",
+      "n_ideality": 2.374282611339983,
+      "saturation_slope_over_VT": 2.374282611339983
+    },
+    {
+      "folder": "Wed9",
+      "device": "W9-D3",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Wed9/W9-D3-Dark_JV.csv",
+      "n_ideality": 2.2630749312932448,
+      "saturation_slope_over_VT": 2.4654991900316805
+    },
+    {
+      "folder": "Wed9",
+      "device": "W9-D4",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Wed9/W9-D4-Dark_JV.csv",
+      "n_ideality": 2.2734852061057707,
+      "saturation_slope_over_VT": 2.2734852061057707
+    },
+    {
+      "folder": "Wed9",
+      "device": "W9-D5",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Wed9/W9-D5-Dark_JV.csv",
+      "n_ideality": 2.077478966341119,
+      "saturation_slope_over_VT": 2.077478966341119
+    },
+    {
+      "folder": "Wed9",
+      "device": "W9-D6",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Wed9/W9-D6-Dark_JV.csv",
+      "n_ideality": 2.5728441166829485,
+      "saturation_slope_over_VT": 2.624002864633381
+    },
+    {
+      "folder": "Wed9",
+      "device": "W9-D7",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Wed9/W9-D7-Dark_JV.csv",
+      "n_ideality": 1.7934116828998659,
+      "saturation_slope_over_VT": 1.7934116828998659
+    },
+    {
+      "folder": "Wed9",
+      "device": "W9-D8",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Wed9/W9-D8-Dark_JV.csv",
+      "n_ideality": 1.907573738709587,
+      "saturation_slope_over_VT": 1.907573738709587
+    },
+    {
+      "folder": "Wed9",
+      "device": "W9-D9",
+      "dark_csv": "/Users/lukehuang/Documents/spring_26/6.2600/Solar Cell Presentation/Wed9/W9-D9-Dark_JV.csv",
+      "n_ideality": 2.591737194546558,
+      "saturation_slope_over_VT": 2.703148653173823
+    }
+  ]
+}
